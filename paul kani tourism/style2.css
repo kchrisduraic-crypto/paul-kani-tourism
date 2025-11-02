@@ -1,0 +1,261 @@
+body{
+    background-image: url('back 2.jpg');
+    background-repeat: no-repeat;
+    background-size: 1400px 700px;  
+}
+.thailand{
+border-radius: 50%;
+width: 200px;
+height: 150px;
+transition: 1s;
+   padding-left: 100px;
+ position: relative;
+ right: 70px;
+ z-index: 5;
+ opacity: 0.7;
+}
+.japan{
+    border-radius: 50%;
+    width: 200px; 
+    height: 150px;
+    transition: 1s;
+       padding-left: 100px;
+        position: relative;
+ right: 100px;
+ z-index: 4;
+ opacity: 0.7;
+}
+.pilipas{
+    border-radius: 50%;
+    width: 200px;
+   height: 150px;
+   transition: 1s;
+   padding-left: 100px;
+   position: relative;
+   right : 150px;
+   z-index: 3;
+   opacity: 0.7;
+}
+.lakshadweep{   
+    opacity: 0.7;
+         position: relative;
+ right: 200px;
+    border-radius: 50%;
+    width: 200px;
+    transition: 1s;
+    height: 150px;
+       padding-left: 100px;
+       z-index: 2;
+}.vietnam{bottom: 150px;
+            position: relative;
+   left: 980px;
+    border-radius: 50%;
+    width: 200px;
+    height: 150px;
+    transition: 1s;
+       padding-left: 100px;
+       z-index: 1;
+       opacity: 0.7;
+}
+.thailand:hover,.japan:hover,.pilipas:hover,.lakshadweep:hover,.vietnam:hover{
+    transform: scale(2);
+    transition: 1s;
+    opacity: 0.8;
+}
+.title{
+    text-shadow:8px  5px green ;
+    color: blanchedalmond;
+    text-align: right;
+}
+.t1{
+  bottom: 160px;
+  position: relative;
+  z-index: 6;
+color:whitesmoke;
+border: 2px;
+border: solid;
+display: inline-block;
+width: 200px;
+}
+.t2{
+  bottom: 440px;
+  position: relative;
+  z-index: 6;
+color:whitesmoke;
+border: 2px;
+border: solid;
+display: inline-block;
+left: 300px;
+width: 200px;
+
+}
+.t3{
+  bottom: 835px;
+  position: relative;
+  z-index: 6;
+color:whitesmoke;
+border: 2px;
+border: solid;
+display: inline-block;
+left: 580px;
+width: 200px;
+
+}
+#t3{
+  bottom: 720px;
+  position: relative;
+  z-index: 6;
+color:whitesmoke;
+border: 2px;
+border: solid;
+display: inline-block;
+left: 580px;
+width: 200px;
+
+}
+.t4{
+  bottom: 835px;
+  position: relative;
+  z-index: 6;
+color:whitesmoke;
+border: 2px;
+border: solid;
+display: inline-block;
+left: 640px;
+width: 200px;
+
+}
+#t4{
+  bottom: 835px;
+  position: relative;
+  z-index: 6;
+color:whitesmoke;
+border: 2px;
+border: solid;
+display: inline-block;
+left: 840px;
+width: 200px;
+}
+.t5{
+  bottom: 1130px;
+  position: relative;
+  z-index: 6;
+color:whitesmoke;
+border: 2px;
+border: solid;
+display: inline-block;
+left: 1100px;
+width: 200px;
+
+}
+#t5{
+      bottom: 1115px;
+  position: relative;
+  z-index: 6;
+color:whitesmoke;
+border: 2px;
+border: solid;
+display: inline-block;
+left: 1100px;
+width: 200px;
+
+}
+.t1:hover,.t2:hover,.t3:hover,#t3:hover,.t4:hover,#t4:hover,.t5:hover,#t5:hover,.price1:hover,.price2:hover,.price3:hover,.price4:hover,.price5:hover{
+    transform: scale(1);
+    background-color: black;color: yellowgreen;
+}
+.one{
+    left:395px ;
+    position: relative;
+    z-index: 2;
+    bottom:1030px;
+    display: inline-block;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.two{
+    font-family:'Times New Roman', Times, serif;
+    position: relative;
+    z-index: 2;
+    bottom:1010px;
+    display: inline-block;
+    left: 130px;
+}
+.three{
+right: 100px;
+    position: relative;
+    z-index: 2;
+    bottom:990px;
+    display: inline-block;
+}
+#home{
+right: 700px;
+    position: relative;
+    z-index: 2;
+    bottom:990px;
+    display: inline-block;
+}
+.price1{
+    right: 1083px;
+    position: relative;
+    z-index: 2;
+    bottom:1100px;
+    display: inline-block;
+    border:2px;
+    border: solid;
+    width: 194px;
+    text-align: center;
+       border-color: aliceblue;
+    color: aliceblue;
+}
+.price2{
+    left:300px;
+    position: relative;
+    z-index: 2;
+    bottom:1180px;
+    display: inline-block;
+    border:2px;
+    border: solid;
+    width: 194px;
+    text-align: center;
+       border-color: aliceblue;
+    color: aliceblue;
+}
+.price3{
+    left:375px;
+    position: relative;
+    z-index: 2;
+    bottom:1180px;
+    display: inline-block;
+    border:2px;
+    border: solid;
+    width: 194px;
+    text-align: center;
+       border-color: aliceblue;
+    color: aliceblue;
+}
+.price4{
+    left:430px;
+    position: relative;
+    z-index: 2;
+    bottom:1180px;
+    display: inline-block;
+    border:2px;
+    border: solid;
+    width: 194px;
+    text-align: center;
+       border-color: aliceblue;
+    color: aliceblue;
+}
+.price5{
+    left:486px;
+    position: relative;
+    z-index: 2;
+    bottom:1180px;
+    display: inline-block;
+    border:2px;
+    border: solid;
+    width: 194px;
+    text-align: center;
+    border-color: aliceblue;
+    color: aliceblue;
+}
